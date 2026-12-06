@@ -1,0 +1,187 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "n": 150,
+  "accuracy": 88.0,
+  "by_family": {
+    "bar_max": 100.0,
+    "bar_compare": 96.7,
+    "line_peak": 100.0,
+    "pie_largest": 90.0,
+    "shape_count": 53.3
+  },
+  "by_difficulty": {
+    "easy": 92.2,
+    "medium": 94.0,
+    "hard": 77.6
+  },
+  "matrix": {
+    "bar_max|easy": 100.0,
+    "bar_compare|easy": 100.0,
+    "line_peak|easy": 100.0,
+    "pie_largest|easy": 100.0,
+    "shape_count|easy": 60.0,
+    "bar_max|medium": 100.0,
+    "bar_compare|medium": 90.0,
+    "line_peak|medium": 100.0,
+    "pie_largest|medium": 100.0,
+    "shape_count|medium": 80.0,
+    "bar_max|hard": 100.0,
+    "bar_compare|hard": 100.0,
+    "line_peak|hard": 100.0,
+    "pie_largest|hard": 70.0,
+    "shape_count|hard": 20.0
+  },
+  "unparseable": 0,
+  "failures": [
+    {
+      "id": "shape_count-hard-00014",
+      "family": "shape_count",
+      "difficulty": "hard",
+      "truth": "12",
+      "raw": "11",
+      "pred": "11",
+      "correct": false,
+      "latency_s": 63.64
+    },
+    {
+      "id": "shape_count-hard-00029",
+      "family": "shape_count",
+      "difficulty": "hard",
+      "truth": "9",
+      "raw": "7",
+      "pred": "7",
+      "correct": false,
+      "latency_s": 2.16
+    },
+    {
+      "id": "shape_count-easy-00034",
+      "family": "shape_count",
+      "difficulty": "easy",
+      "truth": "3",
+      "raw": "4",
+      "pred": "4",
+      "correct": false,
+      "latency_s": 2.68
+    },
+    {
+      "id": "shape_count-medium-00039",
+      "family": "shape_count",
+      "difficulty": "medium",
+      "truth": "5",
+      "raw": "6",
+      "pred": "6",
+      "correct": false,
+      "latency_s": 6.89
+    },
+    {
+      "id": "shape_count-hard-00044",
+      "family": "shape_count",
+      "difficulty": "hard",
+      "truth": "9",
+      "raw": "10",
+      "pred": "10",
+      "correct": false,
+      "latency_s": 5.04
+    },
+    {
+      "id": "pie_largest-hard-00058",
+      "family": "pie_largest",
+      "difficulty": "hard",
+      "truth": "Garnet",
+      "raw": "Harbor",
+      "pred": "Harbor",
+      "correct": false,
+      "latency_s": 2.01
+    },
+    {
+      "id": "shape_count-hard-00059",
+      "family": "shape_count",
+      "difficulty": "hard",
+      "truth": "12",
+      "raw": "10",
+      "pred": "10",
+      "correct": false,
+      "latency_s": 2.67
+    },
+    {
+      "id": "shape_count-easy-00064",
+      "family": "shape_count",
+      "difficulty": "easy",
+      "truth": "3",
+      "raw": "4",
+      "pred": "4",
+      "correct": false,
+      "latency_s": 4.54
+    },
+    {
+      "id": "shape_count-hard-00089",
+      "family": "shape_count",
+      "difficulty": "hard",
+      "truth": "14",
+      "raw": "13",
+      "pred": "13",
+      "correct": false,
+      "latency_s": 64.03
+    },
+    {
+      "id": "shape_count-easy-00094",
+      "family": "shape_count",
+      "difficulty": "easy",
+      "truth": "4",
+      "raw": "5",
+      "pred": "5",
+      "correct": false,
+      "latency_s": 2.05
+    },
+    {
+      "id": "pie_largest-hard-00118",
+      "family": "pie_largest",
+      "difficulty": "hard",
+      "truth": "Cobalt",
+      "raw": "Indigo",
+      "pred": "Indigo",
+      "correct": false,
+      "latency_s": 3.06
+    },
+    {
+      "id": "shape_count-hard-00119",
+      "family": "shape_count",
+      "difficulty": "hard",
+      "truth": "9",
+      "raw": "8",
+      "pred": "8",
+      "correct": false,
+      "latency_s": 1.52
+    },
+    {
+      "id": "bar_compare-medium-00126",
+      "family": "bar_compare",
+      "difficulty": "medium",
+      "truth": "yes",
+      "raw": "no",
+      "pred": "no",
+      "correct": false,
+      "latency_s": 1.9
+    },
+    {
+      "id": "pie_largest-hard-00133",
+      "family": "pie_largest",
+      "difficulty": "hard",
+      "truth": "Ember",
+      "raw": "Cobalt",
+      "pred": "Cobalt",
+      "correct": false,
+      "latency_s": 35.27
+    },
+    {
+      "id": "shape_count-hard-00134",
+      "family": "shape_count",
+      "difficulty": "hard",
+      "truth": "14",
+      "raw": "12",
+      "pred": "12",
+      "correct": false,
+      "latency_s": 35.64
+    }
+  ]
+}
