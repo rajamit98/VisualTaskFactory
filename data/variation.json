@@ -1,0 +1,56 @@
+{
+  "unique_images": 150,
+  "total": 150,
+  "families": {
+    "bar_max": {
+      "tasks": 31,
+      "distinct_answers": 16,
+      "answer_entropy_bits": 3.89,
+      "difficulties": {
+        "easy": 11,
+        "medium": 10,
+        "hard": 10
+      }
+    },
+    "bar_compare": {
+      "tasks": 30,
+      "distinct_answers": 2,
+      "answer_entropy_bits": 0.92,
+      "difficulties": {
+        "easy": 10,
+        "medium": 10,
+        "hard": 10
+      }
+    },
+    "line_peak": {
+      "tasks": 29,
+      "distinct_answers": 12,
+      "answer_entropy_bits": 3.29,
+      "difficulties": {
+        "easy": 10,
+        "medium": 10,
+        "hard": 9
+      }
+    },
+    "pie_largest": {
+      "tasks": 30,
+      "distinct_answers": 16,
+      "answer_entropy_bits": 3.83,
+      "difficulties": {
+        "easy": 10,
+        "medium": 10,
+        "hard": 10
+      }
+    },
+    "shape_count": {
+      "tasks": 30,
+      "distinct_answers": 13,
+      "answer_entropy_bits": 3.58,
+      "difficulties": {
+        "easy": 10,
+        "medium": 10,
+        "hard": 10
+      }
+    }
+  }
+}
