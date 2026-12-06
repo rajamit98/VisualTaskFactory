@@ -1,0 +1,36 @@
+{
+  "mutants": {
+    "M1_wrong_label": {
+      "killed": 150,
+      "total": 150,
+      "kill_rate_pct": 100.0
+    },
+    "M2_image_tamper": {
+      "killed": 150,
+      "total": 150,
+      "kill_rate_pct": 100.0
+    }
+  },
+  "by_family": {
+    "bar_max": {
+      "M1_wrong_label": "31/31",
+      "M2_image_tamper": "31/31"
+    },
+    "bar_compare": {
+      "M1_wrong_label": "30/30",
+      "M2_image_tamper": "30/30"
+    },
+    "line_peak": {
+      "M1_wrong_label": "29/29",
+      "M2_image_tamper": "29/29"
+    },
+    "pie_largest": {
+      "M1_wrong_label": "30/30",
+      "M2_image_tamper": "30/30"
+    },
+    "shape_count": {
+      "M1_wrong_label": "30/30",
+      "M2_image_tamper": "30/30"
+    }
+  }
+}
