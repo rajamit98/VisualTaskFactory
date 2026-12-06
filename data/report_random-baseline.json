@@ -1,0 +1,187 @@
+{
+  "model": "random-baseline",
+  "n": 150,
+  "accuracy": 20.0,
+  "by_family": {
+    "bar_max": 16.1,
+    "bar_compare": 36.7,
+    "line_peak": 17.2,
+    "pie_largest": 20.0,
+    "shape_count": 10.0
+  },
+  "by_difficulty": {
+    "easy": 23.5,
+    "medium": 22.0,
+    "hard": 14.3
+  },
+  "matrix": {
+    "bar_max|easy": 18.2,
+    "bar_compare|easy": 30.0,
+    "line_peak|easy": 30.0,
+    "pie_largest|easy": 30.0,
+    "shape_count|easy": 10.0,
+    "bar_max|medium": 20.0,
+    "bar_compare|medium": 60.0,
+    "line_peak|medium": 10.0,
+    "pie_largest|medium": 20.0,
+    "shape_count|medium": 0.0,
+    "bar_max|hard": 10.0,
+    "bar_compare|hard": 20.0,
+    "line_peak|hard": 11.1,
+    "pie_largest|hard": 10.0,
+    "shape_count|hard": 20.0
+  },
+  "unparseable": 0,
+  "failures": [
+    {
+      "id": "bar_max-easy-00000",
+      "family": "bar_max",
+      "difficulty": "easy",
+      "truth": "Kestrel",
+      "raw": "Delta",
+      "pred": "Delta",
+      "correct": false,
+      "latency_s": 0.0
+    },
+    {
+      "id": "line_peak-easy-00002",
+      "family": "line_peak",
+      "difficulty": "easy",
+      "truth": "Mar",
+      "raw": "Jan",
+      "pred": "Jan",
+      "correct": false,
+      "latency_s": 0.0
+    },
+    {
+      "id": "pie_largest-easy-00003",
+      "family": "pie_largest",
+      "difficulty": "easy",
+      "truth": "Quartz",
+      "raw": "Kestrel",
+      "pred": "Kestrel",
+      "correct": false,
+      "latency_s": 0.0
+    },
+    {
+      "id": "shape_count-easy-00004",
+      "family": "shape_count",
+      "difficulty": "easy",
+      "truth": "1",
+      "raw": "8",
+      "pred": "8",
+      "correct": false,
+      "latency_s": 0.0
+    },
+    {
+      "id": "bar_max-medium-00005",
+      "family": "bar_max",
+      "difficulty": "medium",
+      "truth": "Maple",
+      "raw": "Raven",
+      "pred": "Raven",
+      "correct": false,
+      "latency_s": 0.0
+    },
+    {
+      "id": "bar_compare-medium-00006",
+      "family": "bar_compare",
+      "difficulty": "medium",
+      "truth": "yes",
+      "raw": "no",
+      "pred": "no",
+      "correct": false,
+      "latency_s": 0.0
+    },
+    {
+      "id": "line_peak-medium-00007",
+      "family": "line_peak",
+      "difficulty": "medium",
+      "truth": "Apr",
+      "raw": "May",
+      "pred": "May",
+      "correct": false,
+      "latency_s": 0.0
+    },
+    {
+      "id": "shape_count-medium-00009",
+      "family": "shape_count",
+      "difficulty": "medium",
+      "truth": "4",
+      "raw": "5",
+      "pred": "5",
+      "correct": false,
+      "latency_s": 0.0
+    },
+    {
+      "id": "bar_max-hard-00010",
+      "family": "bar_max",
+      "difficulty": "hard",
+      "truth": "Fjord",
+      "raw": "Maple",
+      "pred": "Maple",
+      "correct": false,
+      "latency_s": 0.0
+    },
+    {
+      "id": "bar_compare-hard-00011",
+      "family": "bar_compare",
+      "difficulty": "hard",
+      "truth": "no",
+      "raw": "yes",
+      "pred": "yes",
+      "correct": false,
+      "latency_s": 0.0
+    },
+    {
+      "id": "line_peak-hard-00012",
+      "family": "line_peak",
+      "difficulty": "hard",
+      "truth": "Jul",
+      "raw": "May",
+      "pred": "May",
+      "correct": false,
+      "latency_s": 0.0
+    },
+    {
+      "id": "pie_largest-hard-00013",
+      "family": "pie_largest",
+      "difficulty": "hard",
+      "truth": "Sierra",
+      "raw": "Jasper",
+      "pred": "Jasper",
+      "correct": false,
+      "latency_s": 0.0
+    },
+    {
+      "id": "bar_max-easy-00015",
+      "family": "bar_max",
+      "difficulty": "easy",
+      "truth": "Birch",
+      "raw": "Apex",
+      "pred": "Apex",
+      "correct": false,
+      "latency_s": 0.0
+    },
+    {
+      "id": "bar_compare-easy-00016",
+      "family": "bar_compare",
+      "difficulty": "easy",
+      "truth": "yes",
+      "raw": "no",
+      "pred": "no",
+      "correct": false,
+      "latency_s": 0.0
+    },
+    {
+      "id": "line_peak-easy-00017",
+      "family": "line_peak",
+      "difficulty": "easy",
+      "truth": "Jan",
+      "raw": "May",
+      "pred": "May",
+      "correct": false,
+      "latency_s": 0.0
+    }
+  ]
+}
